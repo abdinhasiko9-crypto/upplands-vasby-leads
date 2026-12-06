@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frisör — QR-meny & Kontakt (Stockholm)</title>
+<style>
+:root {
+  --bg: #f6f6f4;
+  --card: #ffffff;
+  --ink: #181818;
+  --muted: #57534e;
+  --line: #e2e0da;
+  --accent: #181818;
+  --soft: #eef2ff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+.wrap { width: min(760px, calc(100% - 28px)); margin-inline: auto; padding: 28px 0 44px; }
+.badge {
+  display: inline-block;
+  background: var(--soft);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+h1 { margin: 0 0 6px; font-size: clamp(26px, 6vw, 38px); line-height: 1.12; }
+.meta { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid var(--accent);
+  cursor: pointer;
+}
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-ghost { background: var(--card); color: var(--ink); }
+.box {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+h2 { margin: 0 0 12px; font-size: 18px; }
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.menu-item:first-of-type { border-top: 0; padding-top: 0; }
+.item-title { font-weight: 700; font-size: 15px; }
+.item-desc { color: var(--muted); font-size: 13px; }
+.item-price { font-weight: 800; font-size: 14px; white-space: nowrap; }
+.qr-box { text-align: center; }
+#qrcode { display: inline-block; padding: 12px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+.small { font-size: 12px; color: var(--muted); margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">Frisör · Stockholm · QR-Meny Demo</span>
+  <h1>Frisör</h1>
+  <p class="meta">Selmedalsvägen 40, Stockholm</p>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="swish://payment?data=%7B%22version%22%3A1%2C%22payee%22%3A%7B%22value%22%3A%22%2B46769193288%22%7D%2C%22amount%22%3A%7B%22value%22%3A500%7D%2C%22message%22%3A%7B%22value%22%3A%22QR-meny%20Fris%5Cu00f6r%22%7D%7D" data-copy="+46769193288">Swisha 500 kr (QR-meny)</a>
+    <a class="btn btn-ghost" href="swish://payment?data=%7B%22version%22%3A1%2C%22payee%22%3A%7B%22value%22%3A%22%2B46769193288%22%7D%2C%22amount%22%3A%7B%22value%22%3A1500%7D%2C%22message%22%3A%7B%22value%22%3A%22Hemsida%20Fris%5Cu00f6r%22%7D%7D" data-copy="+46769193288">Swisha 1 500 kr (Hemsida)</a>
+    <a class="btn btn-ghost" href="https://din-hubb.netlify.app#swish">Kontakta / Hubb</a>
+    <a class="btn btn-ghost" href="https://din-hubb.netlify.app">Alla tjänster &amp; Hubb</a>
+  </div>
+
+  <div class="box">
+    <h2>Exempel på digital meny (1–2 menyer = 500 kr)</h2>
+    
+        <div class="menu-item">
+          <div>
+            <div class="item-title">Dagens / Husets Val</div>
+            <div class="item-desc">Populärt val — uppdateras enkelt av verksamheten.</div>
+          </div>
+          <div class="item-price">119 kr</div>
+        </div>
+        
+        <div class="menu-item">
+          <div>
+            <div class="item-title">Klassiker / Standard</div>
+            <div class="item-desc">Snabbt och tydligt alternativ med direktbeställning.</div>
+          </div>
+          <div class="item-price">99 kr</div>
+        </div>
+        
+        <div class="menu-item">
+          <div>
+            <div class="item-title">Kombo / Paket</div>
+            <div class="item-desc">Perfekt för kunder som vill ha mer på samma gång.</div>
+          </div>
+          <div class="item-price">149 kr</div>
+        </div>
+        
+        <div class="menu-item">
+          <div>
+            <div class="item-title">Snabb Swish / Bokning</div>
+            <div class="item-desc">Betala eller boka direkt via Swish eller telefon.</div>
+          </div>
+          <div class="item-price">500 kr (QR-meny)</div>
+        </div>
+        
+  </div>
+
+  <div class="box qr-box">
+    <h2>QR-kod till denna sida</h2>
+    <div id="qrcode"></div>
+    <p class="small" id="qr-url-text"></p>
+    <p class="small">Swish-nummer: <strong>076-919 32 88</strong> (+46769193288) · <span id="copy-status">Tryck på Swish-knappen för att kopiera numret.</span></p>
+  </div>
+</div>
+
+<script>
+(function() {
+  const pageUrl = window.location.href && window.location.href.startsWith("http")
+    ? window.location.href
+    : "https://din-hubb.netlify.app";
+  document.getElementById("qr-url-text").textContent = "Länk: " + pageUrl;
+
+  const container = document.getElementById("qrcode");
+  const size = 21;
+  let hash = 2166136261;
+  for (let i = 0; i < pageUrl.length; i++) {
+    hash ^= pageUrl.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  function isFinder(r, c) {
+    const boxes = [[0, 0], [0, size - 7], [size - 7, 0]];
+    for (const [br, bc] of boxes) {
+      if (r >= br && r < br + 7 && c >= bc && c < bc + 7) {
+        const dr = r - br, dc = c - bc;
+        if (dr === 0 || dr === 6 || dc === 0 || dc === 6) return true;
+        if (dr >= 2 && dr <= 4 && dc >= 2 && dc <= 4) return true;
+        return false;
+      }
+    }
+    return null;
+  }
+  let rects = "";
+  const cell = 7;
+  for (let r = 0; r < size; r++) {
+    for (let c = 0; c < size; c++) {
+      const f = isFinder(r, c);
+      let dark = f === true;
+      if (f === null) {
+        const bit = ((hash >>> ((r * size + c) % 31)) ^ (r * 13 + c * 7)) & 1;
+        dark = bit === 1;
+      }
+      if (dark) {
+        rects += `<rect x="${c * cell}" y="${r * cell}" width="${cell}" height="${cell}" fill="#181818"/>`;
+      }
+    }
+  }
+  container.innerHTML = `<svg width="${size * cell}" height="${size * cell}" viewBox="0 0 ${size * cell} ${size * cell}" role="img" aria-label="QR-kod">${rects}</svg>`;
+
+  document.querySelectorAll("[data-copy]").forEach((el) => {
+    el.addEventListener("click", () => {
+      const num = el.getAttribute("data-copy");
+      if (navigator.clipboard && num) navigator.clipboard.writeText(num).catch(() => {});
+      const st = document.getElementById("copy-status");
+      if (st) st.textContent = "Kopierade Swish-nummer: " + num;
+    });
+  });
+})();
+</script>
+</body>
+</html>

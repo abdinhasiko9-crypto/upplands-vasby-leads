@@ -1,0 +1,95 @@
+UPPDATERAD: 2026-12-06T09:57:50+00:00
+MÅL DENNA VECKA: Minst 1–2 Swish-försäljningar (QR-meny 500 kr / Hemsida 1 500–5 000 kr / Studieblad 100 kr / Profilteckning 150 kr)
+DIN HUBB: https://din-hubb.netlify.app
+SWISH: +46769193288 (076-919 32 88)
+======================================================================
+
+1. Väsby Pizzeria Express (Upplands Väsby · pizzeria)
+   Adress: Hagvägen, Upplands Väsby | Tel: saknas
+   Sparade demo-filer: demos/vasby-pizzeria-express-upplands-vasby_qr_meny.html | demos/vasby-pizzeria-express-upplands-vasby_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Väsby Pizzeria Express! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Upplands Väsby. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+2. Pizzeria Valentino (Upplands Väsby · pizzeria)
+   Adress: Kvarnvägen 1C, Upplands Väsby | Tel: saknas
+   Sparade demo-filer: demos/pizzeria-valentino-upplands-vasby_qr_meny.html | demos/pizzeria-valentino-upplands-vasby_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Pizzeria Valentino! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Upplands Väsby. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+3. Klippoteket Upplands Väsby (Upplands Väsby · frisör)
+   Adress: Himmelsgränd, Upplands Väsby | Tel: saknas
+   Sparade demo-filer: demos/klippoteket-upplands-vasby-upplands-vasby_qr_meny.html | demos/klippoteket-upplands-vasby-upplands-vasby_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Klippoteket Upplands Väsby! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Upplands Väsby. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+4. Café Spiltan (Upplands Väsby · café)
+   Adress: Ödsmarksvägen, Fresta | Tel: saknas
+   Sparade demo-filer: demos/caf-spiltan-upplands-vasby_qr_meny.html | demos/caf-spiltan-upplands-vasby_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Café Spiltan! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Upplands Väsby. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+5. Café Hundkexet (Upplands Väsby · café)
+   Adress: Runsavägen, Upplands Väsby | Tel: saknas
+   Sparade demo-filer: demos/caf-hundkexet-upplands-vasby_qr_meny.html | demos/caf-hundkexet-upplands-vasby_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Café Hundkexet! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Upplands Väsby. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+6. Restaurang Upper West (Upplands Väsby · restaurang)
+   Adress: Kanalvägen, Upplands Väsby | Tel: saknas
+   Sparade demo-filer: demos/restaurang-upper-west-upplands-vasby_qr_meny.html | demos/restaurang-upper-west-upplands-vasby_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Restaurang Upper West! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Upplands Väsby. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+7. Restaurang China Thai (Upplands Väsby · restaurang)
+   Adress: Centralvägen, Upplands Väsby | Tel: +46 8 594 751 00
+   Sparade demo-filer: demos/restaurang-china-thai-upplands-vasby_qr_meny.html | demos/restaurang-china-thai-upplands-vasby_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Restaurang China Thai! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Upplands Väsby. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+8. Pizzeria Tranan (Stockholm · pizzeria)
+   Adress: Tranebergsvägen, Stockholm | Tel: +46 8 25 95 15
+   Sparade demo-filer: demos/pizzeria-tranan-stockholm_qr_meny.html | demos/pizzeria-tranan-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Pizzeria Tranan! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+9. Bamses pizzeria (Stockholm · pizzeria)
+   Adress: Grafikvägen, Stockholm | Tel: +46 8 91 53 10
+   Sparade demo-filer: demos/bamses-pizzeria-stockholm_qr_meny.html | demos/bamses-pizzeria-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Bamses pizzeria! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+10. Adam's Barberare (Stockholm · barberare)
+   Adress: Folkungagatan, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/adam-s-barberare-stockholm_qr_meny.html | demos/adam-s-barberare-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Adam's Barberare! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+11. Adams barberare (Stockholm · barberare)
+   Adress: Folkungagatan, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/adams-barberare-stockholm_qr_meny.html | demos/adams-barberare-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Adams barberare! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+12. Frisör (Stockholm · frisör)
+   Adress: Selmedalsvägen 40, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/frisor-stockholm_qr_meny.html | demos/frisor-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Frisör! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+13. Café (Stockholm · café)
+   Adress: Hornsgatan, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/caf-stockholm_qr_meny.html | demos/caf-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Café! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+14. Maida Restaurang (Stockholm · restaurang)
+   Adress: Askebygången, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/maida-restaurang-stockholm_qr_meny.html | demos/maida-restaurang-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Maida Restaurang! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+15. Nagelsalong Hökarängen (Stockholm · nagelsalong)
+   Adress: Hökarängsplan, Stockholm | Tel: +46 73 649 51 56
+   Sparade demo-filer: demos/nagelsalong-hokarangen-stockholm_qr_meny.html | demos/nagelsalong-hokarangen-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Nagelsalong Hökarängen! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
