@@ -1,4 +1,4 @@
-UPPDATERAD: 2026-12-06T09:57:50+00:00
+UPPDATERAD: 2026-12-06T18:38:02+00:00
 MÅL DENNA VECKA: Minst 1–2 Swish-försäljningar (QR-meny 500 kr / Hemsida 1 500–5 000 kr / Studieblad 100 kr / Profilteckning 150 kr)
 DIN HUBB: https://din-hubb.netlify.app
 SWISH: +46769193288 (076-919 32 88)
@@ -71,7 +71,7 @@ SWISH: +46769193288 (076-919 32 88)
    "Hej Adams barberare! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
 
 12. Frisör (Stockholm · frisör)
-   Adress: Selmedalsvägen 40, Stockholm | Tel: saknas
+   Adress: Sankt Eriksgatan, Stockholm | Tel: saknas
    Sparade demo-filer: demos/frisor-stockholm_qr_meny.html | demos/frisor-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
    Meddelande att skicka:
    "Hej Frisör! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
@@ -93,3 +93,33 @@ SWISH: +46769193288 (076-919 32 88)
    Sparade demo-filer: demos/nagelsalong-hokarangen-stockholm_qr_meny.html | demos/nagelsalong-hokarangen-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
    Meddelande att skicka:
    "Hej Nagelsalong Hökarängen! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+16. Restaurang Il Poste (Upplands Väsby · restaurang)
+   Adress: Grimstavägen, Upplands Väsby | Tel: saknas
+   Sparade demo-filer: demos/restaurang-il-poste-upplands-vasby_qr_meny.html | demos/restaurang-il-poste-upplands-vasby_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Restaurang Il Poste! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Upplands Väsby. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+17. Långbro Pizzeria (Stockholm · pizzeria)
+   Adress: Svartlösavägen 79, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/langbro-pizzeria-stockholm_qr_meny.html | demos/langbro-pizzeria-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Långbro Pizzeria! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+18. Bromma Pizzeria (Stockholm · pizzeria)
+   Adress: Klädesvägen, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/bromma-pizzeria-stockholm_qr_meny.html | demos/bromma-pizzeria-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Bromma Pizzeria! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+19. Adams Frisörer & Barberare (Stockholm · barberare)
+   Adress: Döbelnsgatan, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/adams-frisorer-barberare-stockholm_qr_meny.html | demos/adams-frisorer-barberare-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Adams Frisörer & Barberare! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+20. Pamir Restaurang (Stockholm · restaurang)
+   Adress: Vårbergsplan, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/pamir-restaurang-stockholm_qr_meny.html | demos/pamir-restaurang-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Pamir Restaurang! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
