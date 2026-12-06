@@ -1,0 +1,36 @@
+name: Every 2h No-Site Hunter
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run single hunt pass
+        env:
+          RUN_ONCE: "1"
+        run: python every_2h_no_site_hunter.py
+
+      - name: Commit updated leads, demos, and outreach queue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --staged --quiet; then
+            git commit -m "Update leads, QR demos, full site demos, and outreach queue"
+            git push
+          fi
