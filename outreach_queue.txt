@@ -1,4 +1,4 @@
-UPPDATERAD: 2026-12-07T01:46:00+00:00
+UPPDATERAD: 2026-12-07T11:03:23+00:00
 MÅL DENNA VECKA: Minst 1–2 Swish-försäljningar (QR-meny 500 kr / Hemsida 1 500–5 000 kr / Studieblad 100 kr / Profilteckning 150 kr)
 DIN HUBB: https://din-hubb.netlify.app
 SWISH: +46769193288 (076-919 32 88)
@@ -135,3 +135,15 @@ SWISH: +46769193288 (076-919 32 88)
    Sparade demo-filer: demos/wtc-restaurang-stockholm_qr_meny.html | demos/wtc-restaurang-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
    Meddelande att skicka:
    "Hej WTC restaurang! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+23. Ängby Pizzeria (Stockholm · pizzeria)
+   Adress: Ängby torg 4, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/angby-pizzeria-stockholm_qr_meny.html | demos/angby-pizzeria-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Ängby Pizzeria! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+24. Ivanders Pizzeria (Stockholm · pizzeria)
+   Adress: Skönviksvägen 243, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/ivanders-pizzeria-stockholm_qr_meny.html | demos/ivanders-pizzeria-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Ivanders Pizzeria! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"

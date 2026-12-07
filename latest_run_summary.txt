@@ -1,8 +1,8 @@
 SLUTSATS / KÖRNINGSSAMMANFATTNING
-Tidpunkt: 2026-12-07T01:46:00+00:00
+Tidpunkt: 2026-12-07T11:03:23+00:00
 Kontrollerade ställen denna körning: 25
-Ställen utan hemsida i denna körning: 18 (totalt sparade utan hemsida: 22)
-Helt nya leads tillagda: 4
+Ställen utan hemsida i denna körning: 19 (totalt sparade utan hemsida: 24)
+Helt nya leads tillagda: 3
 Exempel utan hemsida: Väsby Pizzeria Express, Pizzeria Valentino, Klippoteket Upplands Väsby, Café Spiltan
-Sparade filer denna körning (40): leads_log.json, leads_report.csv, outreach_queue.txt, latest_run_summary.txt, demos/vasby-pizzeria-express-upplands-vasby_qr_meny.html, demos/vasby-pizzeria-express-upplands-vasby_hemsida.html, demos/pizzeria-valentino-upplands-vasby_qr_meny.html, demos/pizzeria-valentino-upplands-vasby_hemsida.html, demos/klippoteket-upplands-vasby-upplands-vasby_qr_meny.html, demos/klippoteket-upplands-vasby-upplands-vasby_hemsida.html ...
+Sparade filer denna körning (42): leads_log.json, leads_report.csv, outreach_queue.txt, latest_run_summary.txt, demos/vasby-pizzeria-express-upplands-vasby_qr_meny.html, demos/vasby-pizzeria-express-upplands-vasby_hemsida.html, demos/pizzeria-valentino-upplands-vasby_qr_meny.html, demos/pizzeria-valentino-upplands-vasby_hemsida.html, demos/klippoteket-upplands-vasby-upplands-vasby_qr_meny.html, demos/klippoteket-upplands-vasby-upplands-vasby_hemsida.html ...
 Nästa steg mot 1–2 försäljningar denna vecka: Skicka 3–5 meddelanden från outreach_queue.txt med länk till https://din-hubb.netlify.app (Swish 076-919 32 88).
