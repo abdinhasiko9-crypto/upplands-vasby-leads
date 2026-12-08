@@ -1,4 +1,4 @@
-UPPDATERAD: 2026-12-08T01:25:35+00:00
+UPPDATERAD: 2026-12-08T12:53:40+00:00
 MÅL DENNA VECKA: Minst 1–2 Swish-försäljningar (QR-meny 500 kr / Hemsida 1 500–5 000 kr / Studieblad 100 kr / Profilteckning 150 kr)
 DIN HUBB: https://din-hubb.netlify.app
 SWISH: +46769193288 (076-919 32 88)
@@ -71,7 +71,7 @@ SWISH: +46769193288 (076-919 32 88)
    "Hej Adams barberare! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
 
 12. Frisör (Stockholm · frisör)
-   Adress: Selmedalsvägen 40, Stockholm | Tel: saknas
+   Adress: Sankt Eriksgatan, Stockholm | Tel: saknas
    Sparade demo-filer: demos/frisor-stockholm_qr_meny.html | demos/frisor-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
    Meddelande att skicka:
    "Hej Frisör! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
@@ -171,3 +171,39 @@ SWISH: +46769193288 (076-919 32 88)
    Sparade demo-filer: demos/tellus-restaurang-stockholm_qr_meny.html | demos/tellus-restaurang-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
    Meddelande att skicka:
    "Hej Tellus Restaurang! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+29. M. As Restaurang (Upplands Väsby · restaurang)
+   Adress: Kanalvägen 3A, Upplands Väsby | Tel: saknas
+   Sparade demo-filer: demos/m-as-restaurang-upplands-vasby_qr_meny.html | demos/m-as-restaurang-upplands-vasby_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej M. As Restaurang! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Upplands Väsby. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+30. Restaurang Thai House (Upplands Väsby · restaurang)
+   Adress: Kanalvägen 7, Upplands Väsby | Tel: saknas
+   Sparade demo-filer: demos/restaurang-thai-house-upplands-vasby_qr_meny.html | demos/restaurang-thai-house-upplands-vasby_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Restaurang Thai House! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Upplands Väsby. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+31. Gunnars Pizzeria (Stockholm · pizzeria)
+   Adress: Herrängsvägen, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/gunnars-pizzeria-stockholm_qr_meny.html | demos/gunnars-pizzeria-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Gunnars Pizzeria! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+32. Drottningholms Pizzeria (Stockholm · pizzeria)
+   Adress: Rånövägen, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/drottningholms-pizzeria-stockholm_qr_meny.html | demos/drottningholms-pizzeria-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Drottningholms Pizzeria! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+33. Tosca Pizzeria (Stockholm · pizzeria)
+   Adress: Döbelnsgatan, Stockholm | Tel: +4686129110
+   Sparade demo-filer: demos/tosca-pizzeria-stockholm_qr_meny.html | demos/tosca-pizzeria-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Tosca Pizzeria! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+34. Restaurang Sulav (Stockholm · restaurang)
+   Adress: Bredängstorget, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/restaurang-sulav-stockholm_qr_meny.html | demos/restaurang-sulav-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Restaurang Sulav! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
