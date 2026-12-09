@@ -1,4 +1,4 @@
-UPPDATERAD: 2026-12-09T00:33:55+00:00
+UPPDATERAD: 2026-12-09T14:21:56+00:00
 MÅL DENNA VECKA: Minst 1–2 Swish-försäljningar (QR-meny 500 kr / Hemsida 1 500–5 000 kr / Studieblad 100 kr / Profilteckning 150 kr)
 DIN HUBB: https://din-hubb.netlify.app
 SWISH: +46769193288 (076-919 32 88)
@@ -58,11 +58,11 @@ SWISH: +46769193288 (076-919 32 88)
    Meddelande att skicka:
    "Hej Bamses pizzeria! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
 
-10. Adam's Barberare (Stockholm · barberare)
-   Adress: Folkungagatan, Stockholm | Tel: saknas
+10. Adam's barberare (Stockholm · barberare)
+   Adress: Hornsgatan, Stockholm | Tel: saknas
    Sparade demo-filer: demos/adam-s-barberare-stockholm_qr_meny.html | demos/adam-s-barberare-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
    Meddelande att skicka:
-   "Hej Adam's Barberare! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+   "Hej Adam's barberare! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
 
 11. Adams barberare (Stockholm · barberare)
    Adress: Folkungagatan, Stockholm | Tel: saknas
@@ -71,7 +71,7 @@ SWISH: +46769193288 (076-919 32 88)
    "Hej Adams barberare! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
 
 12. Frisör (Stockholm · frisör)
-   Adress: Sankt Eriksgatan, Stockholm | Tel: saknas
+   Adress: Idungatan, Stockholm | Tel: saknas
    Sparade demo-filer: demos/frisor-stockholm_qr_meny.html | demos/frisor-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
    Meddelande att skicka:
    "Hej Frisör! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
@@ -219,3 +219,9 @@ SWISH: +46769193288 (076-919 32 88)
    Sparade demo-filer: demos/nockeby-pizzeria-stockholm_qr_meny.html | demos/nockeby-pizzeria-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
    Meddelande att skicka:
    "Hej Nockeby Pizzeria! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+37. Hagsätra restaurang & bar (Stockholm · restaurang)
+   Adress: Hagsätra Torg 38, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/hagsatra-restaurang-bar-stockholm_qr_meny.html | demos/hagsatra-restaurang-bar-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Hagsätra restaurang & bar! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
