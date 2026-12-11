@@ -1,27 +1,27 @@
 name,area,category,address,phone,website,no_website,qr_demo_file,site_demo_file,source,last_seen,pitched
-Pizzeria Stazione,Upplands Väsby,pizzeria,"Industrivägen, Upplands Väsby",+46 8 590 723 90,http://stazione.se/,False,,,nominatim,2026-12-10T06:07:48+00:00,False
-Väsby Pizzeria Express,Upplands Väsby,pizzeria,"Hagvägen, Upplands Väsby",,,True,demos/vasby-pizzeria-express-upplands-vasby_qr_meny.html,demos/vasby-pizzeria-express-upplands-vasby_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
-Pizzeria Valentino,Upplands Väsby,pizzeria,"Kvarnvägen 1C, Upplands Väsby",,,True,demos/pizzeria-valentino-upplands-vasby_qr_meny.html,demos/pizzeria-valentino-upplands-vasby_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
-Klippoteket Upplands Väsby,Upplands Väsby,frisör,"Himmelsgränd, Upplands Väsby",,,True,demos/klippoteket-upplands-vasby-upplands-vasby_qr_meny.html,demos/klippoteket-upplands-vasby-upplands-vasby_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
-Picchus café,Upplands Väsby,café,"Väsbyvägen 36, Upplands Väsby",+46 859080700,https://www.picchuscafe.se/,False,,,nominatim,2026-12-10T06:07:48+00:00,False
-Café Spiltan,Upplands Väsby,café,"Ödsmarksvägen, Fresta",,,True,demos/caf-spiltan-upplands-vasby_qr_meny.html,demos/caf-spiltan-upplands-vasby_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
-Café Hundkexet,Upplands Väsby,café,"Runsavägen, Upplands Väsby",,,True,demos/caf-hundkexet-upplands-vasby_qr_meny.html,demos/caf-hundkexet-upplands-vasby_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
+Pizzeria Stazione,Upplands Väsby,pizzeria,"Industrivägen, Upplands Väsby",+46 8 590 723 90,http://stazione.se/,False,,,nominatim,2026-12-11T01:11:07+00:00,False
+Väsby Pizzeria Express,Upplands Väsby,pizzeria,"Hagvägen, Upplands Väsby",,,True,demos/vasby-pizzeria-express-upplands-vasby_qr_meny.html,demos/vasby-pizzeria-express-upplands-vasby_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
+Pizzeria Valentino,Upplands Väsby,pizzeria,"Kvarnvägen 1C, Upplands Väsby",,,True,demos/pizzeria-valentino-upplands-vasby_qr_meny.html,demos/pizzeria-valentino-upplands-vasby_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
+Klippoteket Upplands Väsby,Upplands Väsby,frisör,"Himmelsgränd, Upplands Väsby",,,True,demos/klippoteket-upplands-vasby-upplands-vasby_qr_meny.html,demos/klippoteket-upplands-vasby-upplands-vasby_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
+Picchus café,Upplands Väsby,café,"Väsbyvägen 36, Upplands Väsby",+46 859080700,https://www.picchuscafe.se/,False,,,nominatim,2026-12-11T01:11:07+00:00,False
+Café Spiltan,Upplands Väsby,café,"Ödsmarksvägen, Fresta",,,True,demos/caf-spiltan-upplands-vasby_qr_meny.html,demos/caf-spiltan-upplands-vasby_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
+Café Hundkexet,Upplands Väsby,café,"Runsavägen, Upplands Väsby",,,True,demos/caf-hundkexet-upplands-vasby_qr_meny.html,demos/caf-hundkexet-upplands-vasby_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
 Restaurang Upper West,Upplands Väsby,restaurang,"Kanalvägen, Upplands Väsby",,,True,demos/restaurang-upper-west-upplands-vasby_qr_meny.html,demos/restaurang-upper-west-upplands-vasby_hemsida.html,nominatim,2026-12-09T14:21:56+00:00,False
-Restaurang Sigma,Upplands Väsby,restaurang,"Hammarbyvägen 16, Upplands Väsby",+46 8 590 311 52,https://onlinepizza.se/upplands-vasby/pizzeria-sigma/,False,,,nominatim,2026-12-10T06:07:48+00:00,False
-Restaurang China Thai,Upplands Väsby,restaurang,"Centralvägen, Upplands Väsby",+46 8 594 751 00,,True,demos/restaurang-china-thai-upplands-vasby_qr_meny.html,demos/restaurang-china-thai-upplands-vasby_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
+Restaurang Sigma,Upplands Väsby,restaurang,"Hammarbyvägen 16, Upplands Väsby",+46 8 590 311 52,https://onlinepizza.se/upplands-vasby/pizzeria-sigma/,False,,,nominatim,2026-12-11T01:11:07+00:00,False
+Restaurang China Thai,Upplands Väsby,restaurang,"Centralvägen, Upplands Väsby",+46 8 594 751 00,,True,demos/restaurang-china-thai-upplands-vasby_qr_meny.html,demos/restaurang-china-thai-upplands-vasby_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
 Prego Kolgrill & Pizzeria,Stockholm,pizzeria,"Skärlingebacken 5, Stockholm",+46 8 702 12 12,https://pregopizza.se,False,,,nominatim,2026-12-06T09:57:50+00:00,False
 Pizzeria Tranan,Stockholm,pizzeria,"Tranebergsvägen, Stockholm",+46 8 25 95 15,,True,demos/pizzeria-tranan-stockholm_qr_meny.html,demos/pizzeria-tranan-stockholm_hemsida.html,nominatim,2026-12-06T09:57:50+00:00,False
 Bamses pizzeria,Stockholm,pizzeria,"Grafikvägen, Stockholm",+46 8 91 53 10,,True,demos/bamses-pizzeria-stockholm_qr_meny.html,demos/bamses-pizzeria-stockholm_hemsida.html,nominatim,2026-12-06T09:57:50+00:00,False
-Adam's barberare,Stockholm,barberare,"Hornsgatan, Stockholm",,,True,demos/adam-s-barberare-stockholm_qr_meny.html,demos/adam-s-barberare-stockholm_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
-Adams barberare,Stockholm,barberare,"Folkungagatan, Stockholm",,,True,demos/adams-barberare-stockholm_qr_meny.html,demos/adams-barberare-stockholm_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
-Frisör,Stockholm,frisör,"Selmedalsvägen 40, Stockholm",,,True,demos/frisor-stockholm_qr_meny.html,demos/frisor-stockholm_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
-Café,Stockholm,café,"Hornsgatan, Stockholm",,,True,demos/caf-stockholm_qr_meny.html,demos/caf-stockholm_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
-Prinsen,Stockholm,restaurang,"Mäster Samuelsgatan, Stockholm",+46868423811,https://restaurangprinsen.se,False,,,nominatim,2026-12-10T06:07:48+00:00,False
-Ny restaurang i Norra Tensta,Stockholm,restaurang,Stockholm,,https://vaxer.stockholm/projekt/tensta/ny-restaurang-i-norra-tensta/,False,,,nominatim,2026-12-10T06:07:48+00:00,False
+Adam's barberare,Stockholm,barberare,"Hornsgatan, Stockholm",,,True,demos/adam-s-barberare-stockholm_qr_meny.html,demos/adam-s-barberare-stockholm_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
+Adams barberare,Stockholm,barberare,"Folkungagatan, Stockholm",,,True,demos/adams-barberare-stockholm_qr_meny.html,demos/adams-barberare-stockholm_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
+Frisör,Stockholm,frisör,"Sankt Eriksgatan, Stockholm",,,True,demos/frisor-stockholm_qr_meny.html,demos/frisor-stockholm_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
+Café,Stockholm,café,"Hornsgatan, Stockholm",,,True,demos/caf-stockholm_qr_meny.html,demos/caf-stockholm_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
+Prinsen,Stockholm,restaurang,"Mäster Samuelsgatan, Stockholm",+46868423811,https://restaurangprinsen.se,False,,,nominatim,2026-12-11T01:11:07+00:00,False
+Ny restaurang i Norra Tensta,Stockholm,restaurang,Stockholm,,https://vaxer.stockholm/projekt/tensta/ny-restaurang-i-norra-tensta/,False,,,nominatim,2026-12-11T01:11:07+00:00,False
 Maida Restaurang,Stockholm,restaurang,"Askebygången, Stockholm",,,True,demos/maida-restaurang-stockholm_qr_meny.html,demos/maida-restaurang-stockholm_hemsida.html,nominatim,2026-12-06T09:57:50+00:00,False
-Nagelsalong Hökarängen,Stockholm,nagelsalong,"Hökarängsplan, Stockholm",+46 73 649 51 56,,True,demos/nagelsalong-hokarangen-stockholm_qr_meny.html,demos/nagelsalong-hokarangen-stockholm_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
+Nagelsalong Hökarängen,Stockholm,nagelsalong,"Hökarängsplan, Stockholm",+46 73 649 51 56,,True,demos/nagelsalong-hokarangen-stockholm_qr_meny.html,demos/nagelsalong-hokarangen-stockholm_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
 Restaurang & Pizzeria Mexicana,Upplands Väsby,restaurang,"Bergkällavägen 24, Sollentuna kommun",+4687546515,https://mexicanapizzeria.se,False,,,nominatim,2026-12-09T14:21:56+00:00,False
-Restaurang Il Poste,Upplands Väsby,restaurang,"Grimstavägen, Upplands Väsby",,,True,demos/restaurang-il-poste-upplands-vasby_qr_meny.html,demos/restaurang-il-poste-upplands-vasby_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
+Restaurang Il Poste,Upplands Väsby,restaurang,"Grimstavägen, Upplands Väsby",,,True,demos/restaurang-il-poste-upplands-vasby_qr_meny.html,demos/restaurang-il-poste-upplands-vasby_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
 Långbro Pizzeria,Stockholm,pizzeria,"Svartlösavägen 79, Stockholm",,,True,demos/langbro-pizzeria-stockholm_qr_meny.html,demos/langbro-pizzeria-stockholm_hemsida.html,nominatim,2026-12-06T18:38:02+00:00,False
 Bromma Pizzeria,Stockholm,pizzeria,"Klädesvägen, Stockholm",,,True,demos/bromma-pizzeria-stockholm_qr_meny.html,demos/bromma-pizzeria-stockholm_hemsida.html,nominatim,2026-12-06T18:38:02+00:00,False
 Formaggio Pizzeria,Stockholm,pizzeria,"Fleminggatan, Stockholm",+4686517001,https://www.formaggiopizzeria.se/,False,,,nominatim,2026-12-06T18:38:02+00:00,False
@@ -44,10 +44,10 @@ Gunnars Pizzeria,Stockholm,pizzeria,"Herrängsvägen, Stockholm",,,True,demos/gu
 Drottningholms Pizzeria,Stockholm,pizzeria,"Rånövägen, Stockholm",,,True,demos/drottningholms-pizzeria-stockholm_qr_meny.html,demos/drottningholms-pizzeria-stockholm_hemsida.html,nominatim,2026-12-08T12:53:40+00:00,False
 Tosca Pizzeria,Stockholm,pizzeria,"Döbelnsgatan, Stockholm",+4686129110,,True,demos/tosca-pizzeria-stockholm_qr_meny.html,demos/tosca-pizzeria-stockholm_hemsida.html,nominatim,2026-12-08T12:53:40+00:00,False
 Restaurang Sulav,Stockholm,restaurang,"Bredängstorget, Stockholm",,,True,demos/restaurang-sulav-stockholm_qr_meny.html,demos/restaurang-sulav-stockholm_hemsida.html,nominatim,2026-12-09T00:33:55+00:00,False
-Hässelby Pizzeria,Stockholm,pizzeria,"Enspännargatan, Stockholm",,,True,demos/hasselby-pizzeria-stockholm_qr_meny.html,demos/hasselby-pizzeria-stockholm_hemsida.html,nominatim,2026-12-09T14:21:56+00:00,False
-Nockeby Pizzeria,Stockholm,pizzeria,"Skaldevägen, Stockholm",,,True,demos/nockeby-pizzeria-stockholm_qr_meny.html,demos/nockeby-pizzeria-stockholm_hemsida.html,nominatim,2026-12-09T14:21:56+00:00,False
-Pizzeria Kryddan,Stockholm,pizzeria,"Karlskronavägen, Stockholm",+46 8 393962,https://www.restaurangkryddan.se,False,,,nominatim,2026-12-10T06:07:48+00:00,False
+Hässelby Pizzeria,Stockholm,pizzeria,"Enspännargatan, Stockholm",,,True,demos/hasselby-pizzeria-stockholm_qr_meny.html,demos/hasselby-pizzeria-stockholm_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
+Nockeby Pizzeria,Stockholm,pizzeria,"Skaldevägen, Stockholm",,,True,demos/nockeby-pizzeria-stockholm_qr_meny.html,demos/nockeby-pizzeria-stockholm_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False
+Pizzeria Kryddan,Stockholm,pizzeria,"Karlskronavägen, Stockholm",+46 8 393962,https://www.restaurangkryddan.se,False,,,nominatim,2026-12-11T01:11:07+00:00,False
 Hagsätra restaurang & bar,Stockholm,restaurang,"Hagsätra Torg 38, Stockholm",,,True,demos/hagsatra-restaurang-bar-stockholm_qr_meny.html,demos/hagsatra-restaurang-bar-stockholm_hemsida.html,nominatim,2026-12-09T14:21:56+00:00,False
 Pizzeria Tropicana,Stockholm,pizzeria,"Vasaloppsvägen, Stockholm",+46 8 708 91 46,,True,demos/pizzeria-tropicana-stockholm_qr_meny.html,demos/pizzeria-tropicana-stockholm_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
 Ravel Pizzeria,Stockholm,pizzeria,"Cedergrensvägen, Stockholm",,,True,demos/ravel-pizzeria-stockholm_qr_meny.html,demos/ravel-pizzeria-stockholm_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
-Björkhagen Indisk Restaurang,Stockholm,restaurang,"Ystadsvägen 19, Stockholm",,,True,demos/bjorkhagen-indisk-restaurang-stockholm_qr_meny.html,demos/bjorkhagen-indisk-restaurang-stockholm_hemsida.html,nominatim,2026-12-10T06:07:48+00:00,False
+Björkhagen Indisk Restaurang,Stockholm,restaurang,"Ystadsvägen 19, Stockholm",,,True,demos/bjorkhagen-indisk-restaurang-stockholm_qr_meny.html,demos/bjorkhagen-indisk-restaurang-stockholm_hemsida.html,nominatim,2026-12-11T01:11:07+00:00,False

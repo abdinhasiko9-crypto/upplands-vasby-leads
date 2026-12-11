@@ -1,4 +1,4 @@
-UPPDATERAD: 2026-12-10T06:07:48+00:00
+UPPDATERAD: 2026-12-11T01:11:07+00:00
 MÅL DENNA VECKA: Minst 1–2 Swish-försäljningar (QR-meny 500 kr / Hemsida 1 500–5 000 kr / Studieblad 100 kr / Profilteckning 150 kr)
 DIN HUBB: https://din-hubb.netlify.app
 SWISH: +46769193288 (076-919 32 88)
@@ -71,7 +71,7 @@ SWISH: +46769193288 (076-919 32 88)
    "Hej Adams barberare! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
 
 12. Frisör (Stockholm · frisör)
-   Adress: Selmedalsvägen 40, Stockholm | Tel: saknas
+   Adress: Sankt Eriksgatan, Stockholm | Tel: saknas
    Sparade demo-filer: demos/frisor-stockholm_qr_meny.html | demos/frisor-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
    Meddelande att skicka:
    "Hej Frisör! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
