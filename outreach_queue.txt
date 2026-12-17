@@ -1,4 +1,4 @@
-UPPDATERAD: 2026-12-17T12:30:32+00:00
+UPPDATERAD: 2026-12-17T18:51:00+00:00
 MÅL DENNA VECKA: Minst 1–2 Swish-försäljningar (QR-meny 500 kr / Hemsida 1 500–5 000 kr / Studieblad 100 kr / Profilteckning 150 kr)
 DIN HUBB: https://din-hubb.netlify.app
 SWISH: +46769193288 (076-919 32 88)
@@ -321,3 +321,15 @@ SWISH: +46769193288 (076-919 32 88)
    Sparade demo-filer: demos/pizzeria-islandstorget-stockholm_qr_meny.html | demos/pizzeria-islandstorget-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
    Meddelande att skicka:
    "Hej Pizzeria Islandstorget! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+54. Älvsjö Pizzeria (Stockholm · pizzeria)
+   Adress: Älvsjövägen 90, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/alvsjo-pizzeria-stockholm_qr_meny.html | demos/alvsjo-pizzeria-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Älvsjö Pizzeria! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
+
+55. Stadshagen pizzeria (Stockholm · pizzeria)
+   Adress: Sankt Göransgatan, Stockholm | Tel: saknas
+   Sparade demo-filer: demos/stadshagen-pizzeria-stockholm_qr_meny.html | demos/stadshagen-pizzeria-stockholm_hemsida.html | Hubb: https://din-hubb.netlify.app
+   Meddelande att skicka:
+   "Hej Stadshagen pizzeria! Jag tog fram snabba förslag på både en mobil QR-meny (500 kr för 1–2 menyer) och en komplett hemsida (1 500–5 000 kr) för er i Stockholm. Här ser ni min hubb och upplägg: https://din-hubb.netlify.app (Swish: 076-919 32 88). Säg till om ni vill kika på förslaget!"
