@@ -185,6 +185,12 @@
       "checked_count": 25,
       "no_website_count": 17,
       "new_leads_count": 0
+    },
+    {
+      "timestamp": "2026-12-20T00:31:35+00:00",
+      "checked_count": 25,
+      "no_website_count": 20,
+      "new_leads_count": 1
     }
   ],
   "leads_by_key": {
@@ -200,7 +206,7 @@
       "site_demo_file": "",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "vasby-pizzeria-express|upplands-vasby": {
@@ -215,7 +221,7 @@
       "site_demo_file": "demos/vasby-pizzeria-express-upplands-vasby_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "pizzeria-valentino|upplands-vasby": {
@@ -230,7 +236,7 @@
       "site_demo_file": "demos/pizzeria-valentino-upplands-vasby_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "klippoteket-upplands-vasby|upplands-vasby": {
@@ -245,7 +251,7 @@
       "site_demo_file": "demos/klippoteket-upplands-vasby-upplands-vasby_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "picchus-caf|upplands-vasby": {
@@ -260,7 +266,7 @@
       "site_demo_file": "",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "caf-spiltan|upplands-vasby": {
@@ -275,7 +281,7 @@
       "site_demo_file": "demos/caf-spiltan-upplands-vasby_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "caf-hundkexet|upplands-vasby": {
@@ -290,7 +296,7 @@
       "site_demo_file": "demos/caf-hundkexet-upplands-vasby_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "restaurang-upper-west|upplands-vasby": {
@@ -305,7 +311,7 @@
       "site_demo_file": "demos/restaurang-upper-west-upplands-vasby_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T11:35:18+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "restaurang-sigma|upplands-vasby": {
@@ -320,7 +326,7 @@
       "site_demo_file": "",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "restaurang-china-thai|upplands-vasby": {
@@ -335,7 +341,7 @@
       "site_demo_file": "demos/restaurang-china-thai-upplands-vasby_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "prego-kolgrill-pizzeria|stockholm": {
@@ -384,10 +390,10 @@
       "pitched": false
     },
     "adam-s-barberare|stockholm": {
-      "name": "Adam's Barberare",
+      "name": "Adam's barberare",
       "area": "Stockholm",
       "category": "barberare",
-      "address": "Folkungagatan, Stockholm",
+      "address": "Hornsgatan, Stockholm",
       "phone": "",
       "website": "",
       "no_website": true,
@@ -395,7 +401,7 @@
       "site_demo_file": "demos/adam-s-barberare-stockholm_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "adams-barberare|stockholm": {
@@ -410,22 +416,22 @@
       "site_demo_file": "demos/adams-barberare-stockholm_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "frisor|stockholm": {
       "name": "Frisör",
       "area": "Stockholm",
       "category": "frisör",
-      "address": "Gästrikegatan, Stockholm",
-      "phone": "",
+      "address": "Idungatan, Stockholm",
+      "phone": "+46 8 19 37 81",
       "website": "",
       "no_website": true,
       "qr_demo_file": "demos/frisor-stockholm_qr_meny.html",
       "site_demo_file": "demos/frisor-stockholm_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "caf|stockholm": {
@@ -440,7 +446,7 @@
       "site_demo_file": "demos/caf-stockholm_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "prinsen|stockholm": {
@@ -455,7 +461,7 @@
       "site_demo_file": "",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "ny-restaurang-i-norra-tensta|stockholm": {
@@ -470,7 +476,7 @@
       "site_demo_file": "",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "maida-restaurang|stockholm": {
@@ -500,7 +506,7 @@
       "site_demo_file": "demos/nagelsalong-hokarangen-stockholm_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-06T09:57:50+00:00",
-      "last_seen": "2026-12-19T20:55:53+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "restaurang-pizzeria-mexicana|upplands-vasby": {
@@ -890,7 +896,7 @@
       "site_demo_file": "demos/nockeby-pizzeria-stockholm_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-09T00:33:55+00:00",
-      "last_seen": "2026-12-19T16:36:38+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "pizzeria-kryddan|stockholm": {
@@ -1295,7 +1301,7 @@
       "site_demo_file": "demos/pizzeria-georges-stockholm_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-17T12:30:32+00:00",
-      "last_seen": "2026-12-19T16:36:38+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "pizzeria-islandstorget|stockholm": {
@@ -1310,7 +1316,7 @@
       "site_demo_file": "demos/pizzeria-islandstorget-stockholm_hemsida.html",
       "source": "nominatim",
       "first_seen": "2026-12-17T12:30:32+00:00",
-      "last_seen": "2026-12-19T16:36:38+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     },
     "alvsjo-pizzeria|stockholm": {
@@ -1416,6 +1422,21 @@
       "source": "nominatim",
       "first_seen": "2026-12-19T16:36:38+00:00",
       "last_seen": "2026-12-19T20:55:53+00:00",
+      "pitched": false
+    },
+    "restaurang-muraren|stockholm": {
+      "name": "Restaurang Muraren",
+      "area": "Stockholm",
+      "category": "restaurang",
+      "address": "Rökerigatan 19, Stockholm",
+      "phone": "",
+      "website": "",
+      "no_website": true,
+      "qr_demo_file": "demos/restaurang-muraren-stockholm_qr_meny.html",
+      "site_demo_file": "demos/restaurang-muraren-stockholm_hemsida.html",
+      "source": "nominatim",
+      "first_seen": "2026-12-20T00:31:35+00:00",
+      "last_seen": "2026-12-20T00:31:35+00:00",
       "pitched": false
     }
   }
