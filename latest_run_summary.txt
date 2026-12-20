@@ -1,7 +1,7 @@
 SLUTSATS / KÖRNINGSSAMMANFATTNING
-Tidpunkt: 2026-12-20T00:31:35+00:00
+Tidpunkt: 2026-12-20T07:40:03+00:00
 Kontrollerade ställen denna körning: 25
-Ställen utan hemsida i denna körning: 20 (totalt sparade utan hemsida: 57)
+Ställen utan hemsida i denna körning: 20 (totalt sparade utan hemsida: 58)
 Helt nya leads tillagda: 1
 Exempel utan hemsida: Väsby Pizzeria Express, Pizzeria Valentino, Klippoteket Upplands Väsby, Café Spiltan
 Sparade filer denna körning (44): leads_log.json, leads_report.csv, outreach_queue.txt, latest_run_summary.txt, demos/vasby-pizzeria-express-upplands-vasby_qr_meny.html, demos/vasby-pizzeria-express-upplands-vasby_hemsida.html, demos/pizzeria-valentino-upplands-vasby_qr_meny.html, demos/pizzeria-valentino-upplands-vasby_hemsida.html, demos/klippoteket-upplands-vasby-upplands-vasby_qr_meny.html, demos/klippoteket-upplands-vasby-upplands-vasby_hemsida.html ...
