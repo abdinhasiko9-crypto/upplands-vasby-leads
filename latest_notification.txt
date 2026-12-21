@@ -1,3 +1,3 @@
-TID: 2026-12-21T14:25:56+00:00
-RUBRIK: Körning klar: 18 ställen utan hemsida
-MEDDELANDE: Kontrollerade 25 ställen, sparade 40 filer och uppdaterade outreach_queue.txt. Exempel: Väsby Pizzeria Express, Pizzeria Valentino, Klippoteket Upplands Väsby, Café Spiltan.
+TID: 2026-12-21T22:51:51+00:00
+RUBRIK: Körning klar: 20 ställen utan hemsida
+MEDDELANDE: Kontrollerade 25 ställen, sparade 44 filer och uppdaterade outreach_queue.txt. Exempel: Väsby Pizzeria Express, Pizzeria Valentino, Klippoteket Upplands Väsby, Café Spiltan.
