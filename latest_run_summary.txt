@@ -1,5 +1,5 @@
 SLUTSATS / KÖRNINGSSAMMANFATTNING
-Tidpunkt: 2026-12-22T13:36:03+00:00
+Tidpunkt: 2026-12-22T20:14:52+00:00
 Kontrollerade ställen denna körning: 25
 Ställen utan hemsida i denna körning: 20 (totalt sparade utan hemsida: 59)
 Helt nya leads tillagda: 0
